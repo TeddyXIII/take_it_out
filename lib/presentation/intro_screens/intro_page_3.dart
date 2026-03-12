@@ -1,0 +1,14 @@
+import 'package:flutter/material.dart';
+
+class IntroPage3 extends StatelessWidget {
+  const IntroPage3({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      color: Colors.green.shade400,
+      // placeholders for future animations/svg images
+      child: Center(child: Text('Page 3')),
+    );
+  }
+}
