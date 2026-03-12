@@ -9,6 +9,8 @@ class HomeYou extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         //AppBar
+        title: Text('Take it out'),
+        centerTitle: true,
         backgroundColor: const Color.fromARGB(255, 255, 255, 255),
         // top section
         //defining leading width
@@ -18,7 +20,7 @@ class HomeYou extends StatelessWidget {
           onPressed: () {},
           icon: const Icon(Icons.account_circle),
         ),
-        title: Text('You'),
+        // title label: Text('You'),
         actions: <Widget>[
           IconButton(onPressed: () {}, icon: Icon(Icons.menu_rounded)),
         ],
