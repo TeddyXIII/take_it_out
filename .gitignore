@@ -45,6 +45,13 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+<<<<<<< HEAD
 android/app/.gradle/nb-cache/subprojects.ser
 android/app/build/reports/problems/problems-report.html
 android/build/reports/problems/problems-report.html
+=======
+
+.gradle/
+build/
+android/app/build/
+>>>>>>> fe0d714010ee80e6b2a865dcafac3a5e3098c22e
