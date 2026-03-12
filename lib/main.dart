@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-// import 'package:take_it_out/home.dart';
-import 'package:take_it_out/presentation/widget/navigation.dart';
+import 'package:take_it_out/homepage.dart';
+// import 'package:take_it_out/presentation/widget/navigation.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,9 +11,13 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: MainNavigation(), // previewing navbar
+      theme: ThemeData(
+        useMaterial3: true,
+        colorSchemeSeed: Color.fromARGB(255, 172, 75, 189),
+      ),
+      home: HomePage(),
     );
   }
 }

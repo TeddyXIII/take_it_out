@@ -1,4 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:take_it_out/presentation/pages/home_you.dart';
+import 'package:take_it_out/presentation/pages/map.dart';
+import 'package:take_it_out/presentation/pages/scanner.dart';
+import 'package:take_it_out/presentation/pages/schedule.dart';
+import 'package:take_it_out/presentation/pages/newsfeed.dart';
 
 class MainNavigation extends StatefulWidget {
   const MainNavigation({super.key});
@@ -15,13 +20,12 @@ class _MainNavigationState extends State<MainNavigation> {
     });
   }
 
-  // icons are placeholders for actual screen widgets for later ... no shiiii
   List<Widget> bodyScreens = const [
-    Icon(Icons.home),
-    Icon(Icons.map),
-    Icon(Icons.scanner),
-    Icon(Icons.calendar_month),
-    Icon(Icons.feed),
+    HomeYou(),
+    myInteractiveMap(),
+    aiScanner(),
+    mySchedule(),
+    myFeed(),
   ];
 
   @override
